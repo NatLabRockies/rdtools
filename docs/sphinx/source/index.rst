@@ -4,6 +4,7 @@
    contain the root `toctree` directive.
 
 .. image:: _images/logo_horizontal_highres.png
+   :alt: RdTools logo
    :width: 600
 
 .. pipe character renders as a blank line, used as spacer after the logo
@@ -64,7 +65,9 @@ the uncertainty in the estimate via a bootstrap calculation. The
 :py:func:`.degradation.degradation_year_on_year` to visualize the calculation.
 
 .. image:: _images/Clearsky_result_updated.png
-   :alt: RdTools degradation results plot
+   :alt: Clear-sky degradation is -0.05% per year (confidence interval -0.22% to
+         0.14%). Sensor-based degradation is -0.43% per year (confidence
+         interval -0.53% to -0.33%).
 
 Drift of weather sensors over time (particularly irradiance) can bias the results
 of this workflow. The preferred way to check for this is to also run the workflow using
@@ -94,7 +97,8 @@ summary table can, for example, be used to plot a histogram of the
 identified soiling rates for the dataset.
 
 .. image:: _images/soiling_histogram.png
-   :alt: RdTools soiling results plot
+   :alt: Histogram with most soiling rates close to zero and one near -1.1%
+         per day.
    :width: 320
    :height: 216
 
@@ -123,7 +127,9 @@ classifying data outages, it estimates lost production and calculates
 energy-weighted system availability.
 
 .. image:: _images/availability_summary.png
-   :alt: RdTools availability analysis plot
+   :alt: Inverter power, system power, and estimated lost power over time.
+         Expected cumulative energy and its uncertainty are plotted where
+         reported production has gaps.
    :width: 696
    :height: 288
 
