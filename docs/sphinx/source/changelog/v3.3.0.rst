@@ -1,0 +1,10 @@
+*************************
+v3.3.0 (unreleased)
+*************************
+
+Bug Fixes
+---------
+* :py:func:`~rdtools.aggregation.aggregation_insol` no longer counts the
+  insolation of points with a missing normalized energy in the weighting.
+  Before, such points lowered the aggregated value, and a period with no
+  normalized energy at all returned 0 instead of NaN.
